@@ -2,9 +2,11 @@
 
 <h2>👨‍💻 Software Development Projects:</h2>
 
-- <b>Full Stack Mobile + Web Apps <i>(Flutter (Flutterflow), Dart, Firebase)</b></i>
+- <b>Full Stack Mobile Apps <i>(Flutter (Flutterflow), Dart, Firebase)</b></i>
   - [Momentum Fitness App](https://github.com/DevinCastillo5/Momentum)
   - [To Do App](https://github.com/DevinCastillo5/TodoApp-FlutterFlow)
+- <b>Web Apps <i>(HTML, CSS, JavaScript)</b></i>
+  - [BetterGains App](https://github.com/DevinCastillo5/csc271_projects)
 - <b>Python</b>
   - [Library App](https://github.com/DevinCastillo5/Library-App)
     - Full Stack App using SQL, Python, and HTML
